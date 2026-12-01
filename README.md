@@ -4,7 +4,7 @@
 
 ### About Me <a href="https://emoji.gg/emoji/90685-cathug"><img src="https://cdn3.emoji.gg/emojis/90685-cathug.png" width="34px" height="34px" alt="CatHug"></a>
 
-**👨‍💻 Full Stack Web Developer | MERN Stack, REST APIs & Production Web Apps 🚀**
+** Full Stack Web Developer | MERN Stack, REST APIs & Production Web Apps **
 
 I'm a Full Stack developer passionate about crafting clean, scalable, and business-oriented web applications. Trained at **ITBA Educación Ejecutiva** and **UTN FRBA**, I specialize in building end-to-end digital products—from responsive React interfaces to custom ordering systems, secure Node.js backends, and cloud deployments.
 
