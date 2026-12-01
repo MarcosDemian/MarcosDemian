@@ -4,20 +4,20 @@
 
 ### About Me <a href="https://emoji.gg/emoji/90685-cathug"><img src="https://cdn3.emoji.gg/emojis/90685-cathug.png" width="34px" height="34px" alt="CatHug"></a>
 
-**👨‍💻 Full Stack Web Developer | MERN Stack & REST APIs 🚀**
+**👨‍💻 Full Stack Web Developer | MERN Stack, REST APIs & Production Web Apps 🚀**
 
-I'm a Full Stack developer passionate about crafting clean, scalable, and user-centered web applications. Trained at **ITBA Educación Ejecutiva** and **UTN FRBA**, I focus on building end-to-end digital products—from designing responsive React interfaces to architecting secure Node.js backends and cloud deployments.
+I'm a Full Stack developer passionate about crafting clean, scalable, and business-oriented web applications. Trained at **ITBA Educación Ejecutiva** and **UTN FRBA**, I specialize in building end-to-end digital products—from responsive React interfaces to custom ordering systems, secure Node.js backends, and cloud deployments.
 
 * **Frontend:** React, Vite, JavaScript (ES6+), HTML5, CSS3, React Router
-* **Backend & Security:** Node.js, Express, RESTful APIs, JWT Authentication, PHP
+* **Backend & Security:** Node.js, Express, RESTful APIs, JWT Authentication, Web Push, PHP
 * **Databases & ODM:** MongoDB, Mongoose, MySQL
-* **Testing & Cloud:** Jest, Supertest, Playwright, Git, Vercel, Render
+* **Testing & Cloud:** Jest, Supertest, Playwright, Git, Cloudflare Pages, Vercel, Render
 
 When I’m not coding, I enjoy spending time with cats <a href="https://emoji.gg/emoji/40406-kitty-blush"><img src="https://cdn3.emoji.gg/emojis/40406-kitty-blush.png" width="26px" height="26px" alt="kitty_blush"></a>, who inspire me with their curiosity and independence. Let’s build something amazing together!
 
 ---
 
-## 🛠️ Tech Stack <a href="https://emoji.gg/emoji/88775-cattoken"><img src="https://cdn3.emoji.gg/emojis/88775-cattoken.gif" width="22px" height="22px" alt="CatToken"></a>
+## Tech Stack <a href="https://emoji.gg/emoji/88775-cattoken"><img src="https://cdn3.emoji.gg/emojis/88775-cattoken.gif" width="22px" height="22px" alt="CatToken"></a>
 
 #### Languages
 <p>
@@ -41,14 +41,15 @@ When I’m not coding, I enjoy spending time with cats <a href="https://emoji.gg
   <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB" alt="Express.js">
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white" alt="JWT">
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
-#### Testing, Tools & Deployment
+#### Testing, Tools & Cloud Deployment
 <p>
   <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest">
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages">
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render">
   <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code">
@@ -56,7 +57,17 @@ When I’m not coding, I enjoy spending time with cats <a href="https://emoji.gg
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### 🍔 [Match Burguer — Restaurant Ordering & Admin Web App](https://match-burguer.pages.dev/)
+Production food-ordering web application built for a commercial burger restaurant. Includes customizable combo builders, ingredient exclusions, half-hour delivery scheduling, store hours and menu visibility management, and real-time Web Push notifications.
+* **Live Demo:** [match-burguer.pages.dev](https://match-burguer.pages.dev/)
+* **Stack:** React, Vite, Node.js, Express, MongoDB, VAPID Web Push, Cloudflare Pages
+
+### 🍝 [Fideos Irene — Corporate Catalog & Product Showcase](https://fideos-irene.pages.dev/)
+Official commercial website for a pasta producer featuring structured technical datasheets, DUN product codes, optimized `.webp` visual assets, and technical SEO indexing.
+* **Live Demo:** [fideos-irene.pages.dev](https://fideos-irene.pages.dev/)
+* **Stack:** React, Vite, Responsive CSS, WebP Optimization, SEO, Cloudflare Pages
 
 ### 🪑 [Mueblería Hermanos Jota — Full Stack E-Commerce](https://github.com/MarcosDemian/E-commerce-Muebleria-Hermanos-Jota-Grupo-1)
 Complete MERN e-commerce platform featuring product catalog management, persistent shopping cart with Context API, JWT authentication, role-based access control (`admin` / `client`), and order history.
